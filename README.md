@@ -9,7 +9,7 @@
 
 1K 表示仅在 ImageNet-1K 上训练。22K→1K 表示先在 ImageNet-22K 上预训练，再在 1K 上微调。每格对应一个公开权重，差异同时可能来自模型结构、数据、优化和微调策略。
 
-[研究计划](PLAN.md) · [实验设计与指标](docs/experiment_design.md) · [文献对比](docs/related_work.md) · [参考文献](docs/references.bib)
+[研究计划](PLAN.md) · [实验设计与指标](docs/experiment_design.md) · [文献对比](docs/related_work.md) · [实测结果与判读](docs/results.md) · [参考文献](docs/references.bib)
 
 ## 1. 准备环境
 
