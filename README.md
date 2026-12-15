@@ -11,6 +11,8 @@
 
 [研究计划](PLAN.md) · [实验设计与指标](docs/experiment_design.md) · [文献对比](docs/related_work.md) · [实测结果与判读](docs/results.md) · [参考文献](docs/references.bib)
 
+组员开始写报告前可先阅读[组员交接说明](docs/team_handoff.md)。逐图预测已随仓库提交，位于 [results/predictions](results/predictions/)。
+
 ## 1. 准备环境
 
 以下命令在仓库根目录的 Windows PowerShell 中依次执行，需要 Conda 和 `curl.exe`。缓存目录放在仓库外。示例使用 D 盘，可替换为自己的目录。后续代码块沿用同一窗口的变量。
@@ -124,4 +126,4 @@ python scripts/plot_results.py --results $results
 
 官方 Mixed-Rand 允许抽到同类背景，自建 D 对其余八类等权。两者分开解读。配对表中 H、R 分别是对转错和错转对的联合比例，净降幅为 H−R，正确性变化率为 H+R。`subset=common` 限定同一规模的四个模型在首个同类背景上均正确，用于检查起点差异。
 
-仓库保留代码、配置和可公开的汇总结果。原始图片、合成图、模型权重、逐图预测、案例和运行环境保存在本地。请遵守[数据发布方的使用说明](https://github.com/MadryLab/backgrounds_challenge)。
+仓库保留代码、配置、逐图预测和汇总结果。原始图片、合成图、模型权重、案例图和运行环境保存在本地。请遵守[数据发布方的使用说明](https://github.com/MadryLab/backgrounds_challenge)。

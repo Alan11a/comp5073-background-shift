@@ -1,6 +1,6 @@
 # 项目交接
 
-> 更新日期：2026-12-14。接手时先读 `AGENTS.md`、本文、`LESSONS_LEARNED.md`、`PLAN.md` 和 `docs/results.md`；本机缓存位置见 Git 忽略的 `LOCAL_HANDOFF.md`。以下状态以当时的文件和验证为准，继续工作前请复核。
+> 更新日期：2026-12-15。接手时先读 `AGENTS.md`、本文、`LESSONS_LEARNED.md`、`PLAN.md` 和 `docs/results.md`；组员入口为 `docs/team_handoff.md`。本机缓存位置见 Git 忽略的 `LOCAL_HANDOFF.md`。
 
 ## 当前目标与范围
 
@@ -14,6 +14,7 @@ COMP5073 选题一：研究背景变化下 ConvNeXt 与 Swin 的泛化表现，�
 - ResNet-50 官方校验：Original 95.63%、Mixed-Same 86.25%、Mixed-Rand 78.91%，与公开值分别相差 0.03、0.05、0.01 个百分点。
 - 八模型完成六种官方条件与原创配对的全部推理，共 56 份模型预测 CSV；另有三份 ResNet-50 校验 CSV。分析生成四张统计表、六组 PNG/PDF 图表及[中文结果总结](docs/results.md)。逐图预测、原图、权重及案例合成图只存本机。
 - 两张极端案例的本地对照图已抽取并人工查看，位于忽略目录 `results/cases/`。文档说明其选择方式和解释边界。
+- 按组员交接需求，逐图预测 CSV 已纳入版本管理。组员可直接复算统计，无需重新推理。
 
 ## 核心实测结果
 

@@ -15,7 +15,6 @@ weights/
 *.safetensors
 *.tar.gz
 *.log
-results/predictions/
 results/cases/
 *.tmp
 LOCAL_HANDOFF.md

@@ -1,6 +1,6 @@
 # 实验结果与判读
 
-> 实测日期：2026-12-14。下文百分数来自本项目八份公开分类权重的真实推理结果。统计原始文件在 `results/tables/`，逐图输出保存在本机被 Git 忽略的 `results/predictions/`。实验条件和公式见[实验设计](experiment_design.md)。
+> 实测日期：2026-12-14。下文百分数来自本项目八份公开分类权重的真实推理结果。统计表在 `results/tables/`，逐图输出在 `results/predictions/`。实验条件和公式见[实验设计](experiment_design.md)。
 
 ## 数据与复现检查
 
